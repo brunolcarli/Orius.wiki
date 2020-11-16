@@ -2,6 +2,14 @@ This page presents the Orius available commands.
 
 ## Quick index:
 
+- [version](https://github.com/brunolcarli/Orius/wiki/Commands-Reference#version)
+- [status](https://github.com/brunolcarli/Orius/wiki/Commands-Reference#status)
+- [skills](https://github.com/brunolcarli/Orius/wiki/Commands-Reference#skills)
+- [set_skill](https://github.com/brunolcarli/Orius/wiki/Commands-Reference#set_skill)
+- [unset_skill](https://github.com/brunolcarli/Orius/wiki/Commands-Reference#unset_skill)
+- [use_skill](https://github.com/brunolcarli/Orius/wiki/Commands-Reference#use_skill)
+- [add_stat](https://github.com/brunolcarli/Orius/wiki/Commands-Reference#add_stat)
+
 ### version
 
 Returns the bot current version.
