@@ -25,7 +25,7 @@
     + [Data models](https://github.com/brunolcarli/Orius/wiki/Data-models)
     + [Techs](https://github.com/brunolcarli/Orius/network/dependencies)
     + [Commands reference](https://github.com/brunolcarli/Orius/wiki/Commands-Reference)
-- **Tutoriais**:https://github.com/brunolcarli/Orius/wiki/References
+- **Tutoriais**:
     + [Noob guide: Usage]() `to do`
     + [Noob guide: Running and developing]() `to do`
 
