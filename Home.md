@@ -22,7 +22,7 @@
 - **Projeto e Sistema**:
     + [Objectives](https://github.com/brunolcarli/Orius/wiki/Objectives)
     + [System architecture](https://github.com/brunolcarli/Orius/wiki/System-architecture)
-    + [Data models]() `to do`
+    + [Data models](https://github.com/brunolcarli/Orius/wiki/Data-models)
     + [Techs](https://github.com/brunolcarli/Orius/network/dependencies)
     + [Commands reference](https://github.com/brunolcarli/Orius/wiki/Commands-Reference)
 - **Tutoriais**:
