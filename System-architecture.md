@@ -142,7 +142,7 @@ The ranks are:
 |---------|----------|
 | 1 ~ 10  | basic    |
 | 11 ~ 30 | champion |
-| 31 - 50 | ultimate |
+| 31 ~ 50 | ultimate |
 | 51+     | master   |
 
 
