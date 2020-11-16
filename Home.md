@@ -20,7 +20,7 @@
 # Index
 
 - **Projeto e Sistema**:
-    + [Objectives](https://github.com/brunolcarli/Orius/wiki/Objectives)
+    + [Goals](https://github.com/brunolcarli/Orius/wiki/Goals)
     + [System architecture](https://github.com/brunolcarli/Orius/wiki/System-architecture)
     + [Data models](https://github.com/brunolcarli/Orius/wiki/Data-models)
     + [Techs](https://github.com/brunolcarli/Orius/network/dependencies)
