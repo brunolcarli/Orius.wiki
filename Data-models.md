@@ -25,7 +25,7 @@ The database structure shou looks like:
             "defense": 10,
             "magic": 10,
             "skillset": [],
-            "learned_skills": []
+            "learned_skills": [],
             "items": [],
             "skill_points": 0,
             "kills": 0,
