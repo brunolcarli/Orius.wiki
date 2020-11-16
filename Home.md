@@ -27,7 +27,7 @@
     + [Commands reference](https://github.com/brunolcarli/Orius/wiki/Commands-Reference)
 - **Tutoriais**:
     + [Noob guide: Usage]() `to do`
-    + [Noob guide: Running and developing]() `to do`
+    + [Noob guide: Running and developing](https://github.com/brunolcarli/Orius/wiki/Noob-Guide:-Develop-and-run)
 
 - [Contribute]() `to do`
 - [References](https://github.com/brunolcarli/Orius/wiki/References)
