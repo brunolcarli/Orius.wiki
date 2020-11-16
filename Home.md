@@ -20,7 +20,7 @@
 # Index
 
 - **Projeto e Sistema**:
-    + [Objectives]() `to do`
+    + [Objectives](https://github.com/brunolcarli/Orius/wiki/Objectives)
     + [System architecture]() `to do`
     + [Data models]() `to do`
     + [Techs](https://github.com/brunolcarli/Orius/network/dependencies)
