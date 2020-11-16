@@ -24,7 +24,7 @@
     + [System architecture]() `to do`
     + [Data models]() `to do`
     + [Techs](https://github.com/brunolcarli/Orius/network/dependencies)
-    + [Commands reference]() `to do`
+    + [Commands reference](https://github.com/brunolcarli/Orius/wiki/Commands-Reference)
 - **Tutoriais**:
     + [Noob guide: Usage]() `to do`
     + [Noob guide: Running and developing]() `to do`
