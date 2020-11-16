@@ -170,3 +170,48 @@ The general damage formula is defined by:
 
 ![damage equation](https://i.ibb.co/yVGxFQ7/Code-Cogs-Eqn.gif)
 
+### Base stats
+
+All players starts with same base stats, which are:
+
+| lv       | 1   |
+|----------|-----|
+| max_hp   | 200 |
+| max_mp   | 100 |
+| strength | 10  |
+| defense  | 10  |
+| magic    | 10  |
+
+## File structure
+
+The file structure is segmented in the `root`, the `orius/` folder and the `core/` folder.
+The root has the main files which are responsible for running the service, such as the `Makefile`, `main.py` and *dockerfiles*.
+The `orius/` folder contains settings and environment stuff, which are necessary for correct program execution.
+The `core/` folder contains the main source code and logic algorithms.
+
+Bot commands are defined in `core/commands.py`.
+
+```
+.
+├── core
+│   ├── character
+│   │   ├── player.py
+│   │   └── skill.py
+│   ├── commands.py
+│   ├── db_tools.py
+│   └── util.py
+├── docker-compose.yml
+├── Dockerfile
+├── main.py
+├── Makefile
+├── orius
+│   ├── environment
+│   │   ├── docker_template
+│   │   └── template
+│   ├── __init__.py
+│   ├── requirements
+│   │   ├── common.txt
+│   │   └── development.txt
+│   └── settings.py
+└── README.md
+```
