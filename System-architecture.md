@@ -131,6 +131,15 @@ Lv: 100 Next Lv: 158490
 
 So this means that, to reach `lv` **50** is necessary to have send *26.141* messages on a server.
 
+## Skills
+
+Skills are a special movement a member can do. The skill use is for battling purposes, or a player vs player (*pvp*) interaction.
+When a member level up it has a chance of 50% of learning a skill.
+
+Skills has a cost of **movement points** (`mp`) and the member has to spend `mp` to use it.
+Also, skills has a **move power** from weaker skills (20 ~ 40 `power`) to strong skill movements (80 ~ 100 `power`)
+
+The skill gathering is always random, can you collect them all?
 
 ### Learning skills
 
