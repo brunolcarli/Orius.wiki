@@ -131,6 +131,29 @@ Lv: 100 Next Lv: 158490
 
 So this means that, to reach `lv` **50** is necessary to have send *26.141* messages on a server.
 
+## Base stats
+
+All players starts with same base stats, which are:
+
+| lv       | 1   |
+|----------|-----|
+| max_hp   | 200 |
+| max_mp   | 100 |
+| strength | 10  |
+| defense  | 10  |
+| magic    | 10  |
+
+### Lv up attributes
+
+Each time a member levels up, he/she grows randomly the attributes stats.
+
+- `hp` grows randomly between `10` and `50`;
+- `mp` grows a random number between `5` and `25`;
+- `strength`, `defense` and `magic` grows randomly between `0` and `2`;
+
+Each time member levels up, he/she earns `2` skill points to spend on any attribute he/she wants to.
+
+
 ## Skills
 
 Skills are a special movement a member can do. The skill use is for battling purposes, or a player vs player (*pvp*) interaction.
@@ -155,16 +178,6 @@ The ranks are:
 | 51+     | master   |
 
 
-### Lv up attributes
-
-Each time a member levels up, he/she grows randomly the attributes stats.
-
-- `hp` grows randomly between `10` and `50`;
-- `mp` grows a random number between `5` and `25`;
-- `strength`, `defense` and `magic` grows randomly between `0` and `2`;
-
-Each time member levels up, he/she earns `2` skill points to spend on any attribute he/she wants to.
-
 ### Skill damage
 
 The skill damage is calculated whenever a member uses a skill on another member. To calculate the damage the computer will use the skill power, and a variable attribute value that depends on skill type:
@@ -178,18 +191,6 @@ The general damage formula is defined by:
 
 
 ![damage equation](https://i.ibb.co/yVGxFQ7/Code-Cogs-Eqn.gif)
-
-### Base stats
-
-All players starts with same base stats, which are:
-
-| lv       | 1   |
-|----------|-----|
-| max_hp   | 200 |
-| max_mp   | 100 |
-| strength | 10  |
-| defense  | 10  |
-| magic    | 10  |
 
 ## File structure
 
