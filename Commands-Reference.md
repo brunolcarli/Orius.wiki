@@ -10,6 +10,8 @@ This page presents the Orius available commands.
 - [use_skill](https://github.com/brunolcarli/Orius/wiki/Commands-Reference#use_skill)
 - [add_stat](https://github.com/brunolcarli/Orius/wiki/Commands-Reference#add_stat)
 
+<hr />
+
 ### version
 
 Returns the bot current version.
@@ -24,10 +26,12 @@ Returns the bot current version.
 o:version
 ```
 
+<hr />
+
 ### status
 
 Returns user general status.
-The status shows general information about the current status of the user, such as `lv`, current and max `hp` and `mp`, attributes of `strenght`, `magic`, `defense` and more.
+The status shows general information about the current status of the user, such as `lv`, current and max `hp` and `mp`, attributes of `strength`, `magic`, `defense` and more.
 
 + **aliases**: [`st`]
 
@@ -38,6 +42,8 @@ The status shows general information about the current status of the user, such 
 ```
 o:status
 ```
+
+<hr />
 
 ### skills
 
@@ -62,6 +68,8 @@ Listing skillset
 o:skills set
 ```
 
+<hr />
+
 ### set_skill
 
 Set a learned skill for combat use. A skill in the skillset can be used for attacking other users. You can assign a learned skill with this command for combat use. You can only assign a learned skill, to check learned skills you have see the command `skills`.
@@ -77,6 +85,8 @@ Set a learned skill for combat use. A skill in the skillset can be used for atta
 o:set shock
 ```
 
+<hr />
+
 ### unset_skill
 
 Unset a skill from skillset. A skill in the skillset can be used for attacking other users.You cant unassign a skill if you have none or only one skill on the skillset.
@@ -91,6 +101,8 @@ Unset a skill from skillset. A skill in the skillset can be used for attacking o
 ```
 o:unset smash
 ```
+
+<hr />
 
 ### use_skill
 
@@ -112,6 +124,8 @@ Casts flame on BeelzeBruno
 o:use flame @BeelzeBruno
 ```
 
+<hr />
+
 ### add_stat
 
 Increment an stat attribute by spending a skill point on it.
@@ -128,4 +142,26 @@ You must have skill points enough for the transaction.
 Increase `magic` in `3`
 ```
 o:add_stat magic 3
+```
+
+<hr />
+
+### reset
+
+Resets your character to initial stats condition.
+
+The minimum `lv` required to reset is **50**.
+
+Your `lv` will return to **1**. All stats will return to base stats.
+All skills will be forgotten.
+But, all skill points earned will be retain and the character will start again with that many skill points to redistribute anyway you like.
+
++ **Aliases**: [`rst`]
+
++ **Params**: None.
+
+**Usage**:
+
+```
+o:reset
 ```
