@@ -9,6 +9,8 @@ This page presents the Orius available commands.
 - [unset_skill](https://github.com/brunolcarli/Orius/wiki/Commands-Reference#unset_skill)
 - [use_skill](https://github.com/brunolcarli/Orius/wiki/Commands-Reference#use_skill)
 - [add_stat](https://github.com/brunolcarli/Orius/wiki/Commands-Reference#add_stat)
+- [reset](https://github.com/brunolcarli/Orius/wiki/Commands-Reference#reset)
+
 
 <hr />
 
