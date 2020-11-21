@@ -45,6 +45,8 @@ The status shows general information about the current status of the user, such 
 o:status
 ```
 
+![status print](https://i.ibb.co/YR469cd/Captura-de-Tela-2020-11-21-a-s-17-16-13.png)
+
 <hr />
 
 ### skills
@@ -65,10 +67,14 @@ Listing learned skills:
 o:skills
 ```
 
+![skills print](https://i.ibb.co/n7Q7B9H/Captura-de-Tela-2020-11-21-a-s-15-54-34.png)
+
 Listing skillset
 ```
 o:skills set
 ```
+
+![skills set print](https://i.ibb.co/GQWGh6S/Captura-de-Tela-2020-11-21-a-s-15-55-42.png)
 
 <hr />
 
@@ -87,6 +93,8 @@ Set a learned skill for combat use. A skill in the skillset can be used for atta
 o:set shock
 ```
 
+![set skill print](https://i.ibb.co/mzdGjFw/Captura-de-Tela-2020-11-21-a-s-17-16-49.png)
+
 <hr />
 
 ### unset_skill
@@ -103,6 +111,8 @@ Unset a skill from skillset. A skill in the skillset can be used for attacking o
 ```
 o:unset smash
 ```
+
+![unset skill print](https://i.ibb.co/Hg2WDPY/Captura-de-Tela-2020-11-21-a-s-17-17-24.png)
 
 <hr />
 
@@ -126,6 +136,8 @@ Casts flame on BeelzeBruno
 o:use flame @BeelzeBruno
 ```
 
+![use print](https://i.ibb.co/T2Crtzf/Captura-de-Tela-2020-11-21-a-s-15-57-13.png)
+
 <hr />
 
 ### add_stat
@@ -145,6 +157,8 @@ Increase `magic` in `3`
 ```
 o:add_stat magic 3
 ```
+
+![add stat print](https://i.ibb.co/YRh8HgJ/Captura-de-Tela-2020-11-21-a-s-17-16-29.png)
 
 <hr />
 
