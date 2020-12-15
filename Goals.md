@@ -9,4 +9,4 @@ The main features for a initial release is:
 + Spend skill points on attribute status;
 + See your current status and skills;
 + Use a skill on a target member;
-+ Heal 10% hp/mp from hour to hour;
++ Heal `x`% hp/mp from time to time;
