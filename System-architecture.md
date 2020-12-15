@@ -129,7 +129,7 @@ Lv: 99 Next Lv: 154402
 Lv: 100 Next Lv: 158490
 ```
 
-So this means that, to reach `lv` **50** is necessary to have send *26.141* messages on a server.
+So this means that, to reach `lv` **50** is necessary to have send *26.141* messages on a server, assuming that the EXP Factor is setted to `1`.
 
 ## Base stats
 
