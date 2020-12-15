@@ -185,12 +185,12 @@ The skill damage is calculated whenever a member uses a skill on another member.
 - if skill type is **physical**, will use attacker `strength` + skill power against defender `defense`;
 - if skill type is **magic**, will use attacker `magic` + skill power against defender `magic`;
 
-The sum of these attributes will then be divided by `2`, resulting in damage value.
+The sum of these attributes will then be divided by `2` then summed to twice the attacker `lv`, resulting in damage value. Eventually, due to the stats distance of a strong and a weak player could result in low damage, therefore, the minimum damage is `1`.
 
 The general damage formula is defined by:
 
 
-![damage equation](https://i.ibb.co/yVGxFQ7/Code-Cogs-Eqn.gif)
+![damage equation](https://i.ibb.co/kyT2QvR/damage-formula.gif)
 
 ## File structure
 
