@@ -19,13 +19,13 @@
 
 # Index
 
-- **Projeto e Sistema**:
+- **Project and System**:
     + [Goals](https://github.com/brunolcarli/Orius/wiki/Goals)
     + [System architecture](https://github.com/brunolcarli/Orius/wiki/System-architecture)
     + [Data models](https://github.com/brunolcarli/Orius/wiki/Data-models)
     + [Techs](https://github.com/brunolcarli/Orius/network/dependencies)
     + [Commands reference](https://github.com/brunolcarli/Orius/wiki/Commands-Reference)
-- **Tutoriais**:
+- **Tutorials**:
     + [Noob guide: Usage]() `to do`
     + [Noob guide: Running on local machine](https://github.com/brunolcarli/Orius/wiki/Noob-Guide:-Develop-and-run)
 
