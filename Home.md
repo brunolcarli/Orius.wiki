@@ -3,7 +3,7 @@
 <!-- ############################################################################# -->
 
 <table align="center"><tr><td align="center" width="9999">
-<img src="https://camo.githubusercontent.com/f8f1c3871f324e5bb0cc2716036afcca6c6231b366535e1a01e695bb5ad13708/68747470733a2f2f6f70656e67616d656172742e6f72672f73697465732f64656661756c742f66696c65732f7374796c65732f6d656469756d2f7075626c69632f6375746577697a6172642e706e67" align="center" width="200" alt="Project icon">
+<img src="https://camo.githubusercontent.com/8c6d11882ac6227f326532e215741b78910799ebdd86df4a74d44fb402003ed5/68747470733a2f2f6f70656e67616d656172742e6f72672f73697465732f64656661756c742f66696c65732f7374796c65732f6d656469756d2f7075626c69632f6375746577697a6172642e706e67" align="center" width="200" alt="Project icon">
 
 
 # Orius: RPG bot for discord.
