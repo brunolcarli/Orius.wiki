@@ -20,9 +20,9 @@ Anytime a member sends a message on a discord channel that the bot has permissio
 
 To level up each member has an attribute named `next_lv` which defines a value to reach so the member can increment the `lv` by one. The next level defines the amount of messages the member has to sent on the discord server to level up, and its defined by the formula:
 
-![f1]
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=nextLv=\left\lceil{\frac{2(lv^{2.6})}{2}}\right\rceil
+
+$nextLv=\left\lceil{\frac{2(lv^{2.6})}{2}}\right\rceil$
 
 The necessary amount of messages for leveling up based on the above formula is described below:
 
